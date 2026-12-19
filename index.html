@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f8f2">
+    <meta name="description" content="Find your next Mauritius stay, day out or local experience.">
+    <title>Go Mauritius — Find your island moment</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Go Mauritius home"><span class="brand-mark">go<span>.</span></span><span class="brand-name">mauritius</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#discover" data-i18n="navExplore">Explore</a>
+        <a href="#how-it-works" data-i18n="navHow">How it works</a>
+      </nav>
+      <div class="header-actions">
+        <label class="language-picker"><span class="sr-only" data-i18n="language">Language</span><select id="language-select" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option></select></label>
+        <button class="sign-in-button" type="button" data-i18n="signIn">Sign in</button>
+        <span class="account-name" id="account-name" hidden></span>
+        <button class="sign-out-button" id="sign-out-button" type="button" hidden>Sign out</button>
+        <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">YOUR ISLAND, YOUR WAY</span></p>
+          <h1 id="hero-title"><span data-i18n="heroLineOne">Find your</span><br><span class="highlight" data-i18n="heroLineTwo">island moment.</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">A little escape, a lot of Mauritius. Discover stays, day-outs and experiences chosen with local know-how.</p>
+          <div class="hero-proof"><span class="proof-avatars" aria-hidden="true"><i>✦</i><i>✿</i><i>◉</i></span><span data-i18n="heroProof">Made for locals. Loved by visitors.</span></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Illustration of the Mauritius coastline">
+          <div class="sun"></div><div class="island island-back"></div><div class="island island-front"></div>
+          <div class="ocean-line ocean-line-one"></div><div class="ocean-line ocean-line-two"></div>
+          <div class="hero-sticker"><span>✦</span><span data-i18n="heroSticker">Island<br>time</span></div>
+          <span class="hero-art-caption">20° 10' S &nbsp; 57° 31' E</span>
+        </div>
+        <div class="search-panel" id="discover">
+          <div class="search-field destination-field">
+            <label for="destination" data-i18n="where">Where to?</label>
+            <div class="input-with-icon"><span aria-hidden="true">⌖</span><input id="destination" type="search" placeholder="Try Grand Baie, Le Morne…" autocomplete="off"></div>
+          </div>
+          <div class="search-field date-field">
+            <label for="visit-date" data-i18n="when">When?</label>
+            <div class="input-with-icon"><span aria-hidden="true">▦</span><input id="visit-date" type="date"></div>
+          </div>
+          <div class="search-field type-field">
+            <label for="category-select" data-i18n="what">What are you after?</label>
+            <div class="input-with-icon"><span aria-hidden="true">✧</span><select id="category-select"><option value="all" data-i18n="allExperiences">All experiences</option><option value="stay" data-i18n="stays">Stays</option><option value="day" data-i18n="dayPasses">Day passes</option><option value="activity" data-i18n="activities">Activities</option></select></div>
+          </div>
+          <button class="search-button" id="search-button" type="button"><span aria-hidden="true">⌕</span><span data-i18n="search">Search</span></button>
+        </div>
+      </section>
+
+      <section class="discovery-section" aria-labelledby="discovery-title">
+        <div class="section-topline">
+          <div><p class="eyebrow section-eyebrow" data-i18n="localPicks">A GOOD PLACE TO START</p><h2 id="discovery-title" data-i18n="discoverTitle">A little something for<br>every kind of day.</h2></div>
+          <div class="resident-control"><span class="resident-icon">✿</span><span><strong data-i18n="residentTitle">I’m a resident</strong><small data-i18n="residentSubtitle">See local offers</small></span><label class="toggle"><input id="resident-toggle" type="checkbox" aria-label="Show resident prices"><span class="toggle-slider"></span></label></div>
+        </div>
+        <div class="category-tabs" role="group" aria-label="Filter by experience type">
+          <button class="category-tab active" data-category="all" type="button"><span>✧</span><span data-i18n="everything">Everything</span></button>
+          <button class="category-tab" data-category="stay" type="button"><span>⌂</span><span data-i18n="stays">Stays</span></button>
+          <button class="category-tab" data-category="day" type="button"><span>☼</span><span data-i18n="dayPasses">Day passes</span></button>
+          <button class="category-tab" data-category="activity" type="button"><span>◌</span><span data-i18n="activities">Activities</span></button>
+          <label class="region-filter"><span class="sr-only" data-i18n="filterRegion">Filter by region</span><select id="region-select"><option value="all" data-i18n="allMauritius">All Mauritius</option><option value="North">North</option><option value="West">West</option><option value="South">South</option><option value="East">East</option></select></label>
+        </div>
+        <div class="results-note" id="results-note" aria-live="polite"></div>
+        <div class="listing-grid" id="listing-grid"></div>
+        <div class="empty-state" id="empty-state" hidden><span>◌</span><h3 data-i18n="noResults">No island moments found</h3><p data-i18n="tryDifferent">Try another search or clear a filter.</p><button class="text-button" id="clear-filters" type="button" data-i18n="clearFilters">Clear filters</button></div>
+        <p class="demo-note" data-i18n="demoNote">Preview catalogue · Sample offers and prices are illustrative, not bookable.</p>
+      </section>
+
+      <section class="local-section" id="how-it-works">
+        <div class="local-art"><span class="local-sun">☼</span><span class="local-stamp">MAURITIUS<br>WITH LOVE</span><div class="local-wave"></div><div class="local-palm">♣</div></div>
+        <div class="local-copy"><p class="eyebrow" data-i18n="ourPromise">A MORE LOCAL WAY TO GET AWAY</p><h2 data-i18n="localTitle">Good plans.<br>Good people.<br><span>Good island.</span></h2><p data-i18n="localDescription">We’re building a better way to find the places and people that make Mauritius special. Local businesses, thoughtful picks and all the details up front.</p><a class="learn-link" href="#discover"><span data-i18n="explorePicks">Explore the picks</span><span aria-hidden="true">↗</span></a></div>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">go<span>.</span></span><span class="brand-name">mauritius</span></a><p data-i18n="footerLine">Made with island feeling, in Mauritius.</p><span>© Go Mauritius 2026</span></footer>
+
+    <dialog class="listing-dialog" id="listing-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close">×</button>
+      <img id="dialog-image" alt="">
+      <div class="dialog-content"><p class="eyebrow" id="dialog-category"></p><h2 id="dialog-title"></h2><p id="dialog-location"></p><p id="dialog-description"></p><div class="dialog-price" id="dialog-price"></div><p class="dialog-disclaimer" data-i18n="dialogNote">This preview is not a live offer. Booking will be available when verified partner inventory is connected.</p></div>
+    </dialog>
+
+    <dialog class="auth-dialog" id="auth-dialog" aria-labelledby="auth-title">
+      <button class="dialog-close" id="auth-close" type="button" aria-label="Close">×</button>
+      <div class="auth-dialog-content">
+        <p class="eyebrow">YOUR GO MAURITIUS ACCOUNT</p>
+        <h2 id="auth-title">Welcome back</h2>
+        <div class="auth-tabs" role="group" aria-label="Account action">
+          <button type="button" class="auth-tab active" id="show-login">Sign in</button>
+          <button type="button" class="auth-tab" id="show-register">Create account</button>
+        </div>
+        <form id="login-form" class="auth-form">
+          <label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" autocomplete="email" required maxlength="254">
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required maxlength="128">
+          <button class="auth-submit" type="submit">Sign in</button>
+        </form>
+        <form id="register-form" class="auth-form" hidden>
+          <label for="register-name">Display name</label>
+          <input id="register-name" name="display_name" type="text" autocomplete="name" required maxlength="80">
+          <label for="register-email">Email</label>
+          <input id="register-email" name="email" type="email" autocomplete="email" required maxlength="254">
+          <label for="register-password">Password</label>
+          <input id="register-password" name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="128" aria-describedby="password-hint">
+          <small id="password-hint">Use at least 12 characters.</small>
+          <button class="auth-submit" type="submit">Create account</button>
+        </form>
+        <p class="auth-status" id="auth-status" role="status" aria-live="polite"></p>
+        <a class="verification-link" id="verification-link" hidden>Verify email</a>
+        <button class="resend-verification" id="resend-verification" type="button" hidden>Resend verification email</button>
+      </div>
+    </dialog>
+  </body>
+</html>

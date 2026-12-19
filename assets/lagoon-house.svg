@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6d5aa"/><stop offset="1" stop-color="#e8e7c9"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#70b8b2"/><stop offset="1" stop-color="#2e766e"/></linearGradient></defs>
+  <rect width="1000" height="700" fill="url(#sky)"/><circle cx="747" cy="172" r="83" fill="#ee9c77"/>
+  <path d="M0 335Q155 276 310 330T620 323t380 12v150H0z" fill="#7b9d7c"/><path d="M0 400q190-40 370 10t360-3 270 3v290H0z" fill="url(#sea)"/>
+  <path d="M0 520q180-22 360 6t360-7 280 0" fill="none" stroke="#d7efe0" stroke-width="8" opacity=".7"/>
+  <path d="M170 378h650v250H170z" fill="#f3eee0"/><path d="M130 380l365-150 364 150z" fill="#925e4d"/>
+  <path d="M258 400h152v125H258zM450 400h145v125H450zM633 400h130v125H633z" fill="#74a99b"/>
+  <path d="M210 530h565v31H210z" fill="#d5c7a6"/><path d="M0 628q250-72 480 10t520-18v80H0z" fill="#d7c28f"/>
+  <path d="M85 504q30-112 65-143 22 85 10 151M870 510q-25-123-56-153-27 90-18 157" fill="none" stroke="#315f4c" stroke-width="17" stroke-linecap="round"/>
+</svg>

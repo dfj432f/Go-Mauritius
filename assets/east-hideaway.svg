@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f4d6ae"/><stop offset="1" stop-color="#d7e8d2"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#7bc5ba"/><stop offset="1" stop-color="#38847c"/></linearGradient></defs>
+  <rect width="1000" height="700" fill="url(#sky)"/><circle cx="225" cy="170" r="75" fill="#ef9a76"/>
+  <path d="M0 330q220-52 390 4t300 0 310 3v152H0z" fill="#819a71"/><path d="M0 418q190-38 380 5t350-4 270 0v281H0z" fill="url(#water)"/>
+  <path d="M0 528q200-31 390 4t360-4 250 0" fill="none" stroke="#d7eee0" stroke-width="9"/>
+  <path d="M280 376h468v206H280z" fill="#f2ead5"/><path d="M240 378l275-142 275 142z" fill="#825c48"/>
+  <path d="M355 407h122v111H355zM530 407h134v111H530z" fill="#73aaa0"/>
+  <path d="M220 582h583v29H220z" fill="#c5ac7e"/><path d="M0 642q225-58 465 8t535-18v68H0z" fill="#e5d09c"/>
+  <path d="M108 450q18-115 0-168M110 330q-65-57-99-55M110 348q71-61 116-58M880 457q-16-113 0-161M879 325q-65-54-106-49M881 344q61-55 108-51" fill="none" stroke="#315f4a" stroke-width="15" stroke-linecap="round"/>
+</svg>
