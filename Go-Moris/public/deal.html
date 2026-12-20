@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Choose your dates and guests for a Go Mauritius island stay deal." />
+    <meta name="theme-color" content="#f7f8f4" />
+    <title>Your island deal — Go Mauritius</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/site.js" defer></script>
+    <script src="/deal.js" defer></script>
+  </head>
+  <body class="subpage">
+    <div class="topline">
+      <span class="topline-spark" aria-hidden="true">✦</span>
+      A stay to make your own
+      <a href="/deals.html">Back to deals <span aria-hidden="true">↗</span></a>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Go Mauritius home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span class="brand-wordmark">go <strong>mauritius</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-current" href="/deals.html">Deals</a>
+        <a href="/#stays">Places to stay</a>
+        <a href="/#experiences">Island life</a>
+      </nav>
+      <a class="header-cta account-link" href="/account.html">Sign in <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="deal-detail-wrap">
+      <a class="back-link" href="/deals.html"><span aria-hidden="true">←</span> All island deals</a>
+      <div id="deal-detail" class="deal-detail" aria-live="polite">
+        <p class="loading-message">Loading your island deal…</p>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/" aria-label="Go Mauritius home">
+        <span class="brand-mark" aria-hidden="true">✳</span><span class="brand-wordmark">go <strong>mauritius</strong></span>
+      </a>
+      <p>Your dates, your people, your Mauritius.</p>
+      <span class="footer-copyright">© <span class="current-year"></span> Go Mauritius</span>
+    </footer>
+    <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+      <button class="dialog-close" id="close-dialog" type="button" aria-label="Close booking form">×</button>
+      <div class="dialog-eyebrow">YOUR ISLAND PLANS</div>
+      <h2 id="booking-title">Ask about this <em>stay.</em></h2>
+      <p class="dialog-stay-name" id="dialog-stay-name"></p>
+      <form id="booking-form">
+        <input name="stay-id" type="hidden" />
+        <input name="check-in" type="hidden" />
+        <input name="check-out" type="hidden" />
+        <input name="guests" type="hidden" />
+        <label>Your name<input name="guest-name" type="text" autocomplete="name" required minlength="2" maxlength="100" /></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" /></label>
+        <label>A note for the host <span class="optional-label">optional</span><textarea name="message" rows="3" maxlength="1000" placeholder="Anything you'd like to ask?"></textarea></label>
+        <p class="booking-dates" id="booking-dates"></p>
+        <button class="dialog-submit" type="submit">Send booking request <span aria-hidden="true">↗</span></button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        <p class="form-note">This is a demo request. The host will need to confirm availability.</p>
+      </form>
+    </dialog>
+  </body>
+</html>

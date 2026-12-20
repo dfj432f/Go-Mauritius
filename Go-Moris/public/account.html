@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Sign in or create your Go Mauritius travel account." />
+    <meta name="theme-color" content="#f7f8f4" />
+    <title>Your account — Go Mauritius</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/site.js" defer></script>
+    <script src="/account.js" defer></script>
+  </head>
+  <body class="subpage account-page">
+    <div class="topline">
+      <span class="topline-spark" aria-hidden="true">✦</span>
+      Your island plans, all in one place
+      <a href="/deals.html">Explore deals <span aria-hidden="true">↗</span></a>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Go Mauritius home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span class="brand-wordmark">go <strong>mauritius</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/deals.html">Deals</a>
+        <a href="/#stays">Places to stay</a>
+        <a href="/#experiences">Island life</a>
+      </nav>
+      <a class="header-cta" href="/">Back to home <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="account-main">
+      <section class="account-aside">
+        <div class="eyebrow light-eyebrow"><span class="eyebrow-line"></span> A LITTLE MORE YOU</div>
+        <h1>Keep the island<br />close <em>at hand.</em></h1>
+        <p>Save the stays you love and keep your travel plans together as you find your own Mauritius.</p>
+        <span class="account-aside-note">YOUR ISLAND, YOUR WAY · GO MAURITIUS</span>
+      </section>
+      <section class="account-card" aria-labelledby="account-heading">
+        <div id="account-forms">
+          <div class="account-tabs" role="tablist" aria-label="Account options">
+            <button type="button" class="account-tab is-active" id="login-tab" role="tab" aria-selected="true" aria-controls="login-panel">Sign in</button>
+            <button type="button" class="account-tab" id="register-tab" role="tab" aria-selected="false" aria-controls="register-panel">Create account</button>
+          </div>
+          <section id="login-panel" role="tabpanel" aria-labelledby="login-tab">
+            <div class="account-kicker">WELCOME BACK</div>
+            <h2 id="account-heading">Your next trip <em>awaits.</em></h2>
+            <p class="account-helper">Sign in to pick up where your island daydream left off.</p>
+            <form id="login-form" class="account-form">
+              <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" /></label>
+              <label>Password<input name="password" type="password" autocomplete="current-password" required maxlength="128" /></label>
+              <button class="dialog-submit" type="submit">Sign in <span aria-hidden="true">↗</span></button>
+            </form>
+          </section>
+          <section id="register-panel" role="tabpanel" aria-labelledby="register-tab" hidden>
+            <div class="account-kicker">MAKE IT YOURS</div>
+            <h2 id="register-heading">A place for your <em>plans.</em></h2>
+            <p class="account-helper">Create an account to keep your favourite island stays close.</p>
+            <form id="register-form" class="account-form">
+              <label>Your name<input name="name" type="text" autocomplete="name" required minlength="2" maxlength="100" /></label>
+              <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" /></label>
+              <label>Password<input name="password" type="password" autocomplete="new-password" required minlength="10" maxlength="128" aria-describedby="password-hint" /></label>
+              <p class="password-hint" id="password-hint">Use at least 10 characters.</p>
+              <button class="dialog-submit" type="submit">Create account <span aria-hidden="true">↗</span></button>
+            </form>
+          </section>
+          <p class="account-feedback" id="account-feedback" role="status" aria-live="polite"></p>
+          <p class="account-terms">By continuing, you're creating a demo account for this starter website.</p>
+        </div>
+        <div id="account-profile" hidden>
+          <div class="account-kicker">YOUR GO MAURITIUS ACCOUNT</div>
+          <h2>Welcome, <em id="profile-name"></em></h2>
+          <p class="account-helper" id="profile-email"></p>
+          <div class="profile-actions">
+            <a class="deal-open-button" href="/deals.html">Browse island deals <span aria-hidden="true">↗</span></a>
+            <button class="signout-button" id="signout-button" type="button">Sign out</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer account-footer">
+      <a class="brand footer-brand" href="/" aria-label="Go Mauritius home">
+        <span class="brand-mark" aria-hidden="true">✳</span><span class="brand-wordmark">go <strong>mauritius</strong></span>
+      </a>
+      <p>Made for finding your own way around the island.</p>
+      <span class="footer-copyright">© <span class="current-year"></span> Go Mauritius</span>
+    </footer>
+  </body>
+</html>
