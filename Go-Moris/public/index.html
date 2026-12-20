@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Find your place in paradise. Explore handpicked stays and island experiences across Mauritius with Go Mauritius."
+    />
+    <meta name="theme-color" content="#f7f8f4" />
+    <title>Go Mauritius — Find your place in paradise</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="topline">
+      <span class="topline-spark" aria-hidden="true">✦</span>
+      Your island escape is closer than you think
+      <a href="#stays">Find your stay <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Go Mauritius home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42" role="img">
+            <path d="M7 25.5c5.4 0 5.4-9 10.8-9s5.4 9 10.8 9 5.4-9 10.8-9" />
+            <path d="M7 32c5.4 0 5.4-9 10.8-9s5.4 9 10.8 9 5.4-9 10.8-9" />
+            <path d="M21 5v8m-4-4h8" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">go <strong>mauritius</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/deals.html">Deals</a>
+        <a href="#stays">Places to stay</a>
+        <a href="#experiences">Island life</a>
+        <a href="#about">Our island</a>
+      </nav>
+      <a class="header-cta account-link" href="/account.html">
+        Sign in <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            MAURITIUS, YOUR WAY
+          </div>
+          <h1 id="hero-title">A little island.<br /><em>A lot of wonder.</em></h1>
+          <p>
+            Find the stay that feels like yours, then let the island do the rest.
+          </p>
+          <a class="text-link hero-link" href="#stays">
+            Find your place <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <div class="hero-caption">
+          <span class="caption-dot"></span>
+          Le Morne, south-west Mauritius
+        </div>
+        <div class="hero-side-note">20° 27′ S &nbsp; 57° 19′ E</div>
+
+        <form class="search-panel" id="search-form">
+          <label class="search-field destination-field">
+            <span class="field-icon" aria-hidden="true">⌖</span>
+            <span class="field-copy">
+              <span class="field-label">Where to?</span>
+              <input
+                id="destination"
+                name="destination"
+                type="search"
+                placeholder="Anywhere in Mauritius"
+                list="destination-options"
+                autocomplete="off"
+              />
+              <datalist id="destination-options">
+                <option value="Grand Baie"></option>
+                <option value="Flic en Flac"></option>
+                <option value="Le Morne"></option>
+                <option value="Belle Mare"></option>
+                <option value="Port Louis"></option>
+                <option value="Trou aux Biches"></option>
+              </datalist>
+            </span>
+          </label>
+          <label class="search-field date-field">
+            <span class="field-icon calendar-icon" aria-hidden="true">▦</span>
+            <span class="field-copy">
+              <span class="field-label">Check in</span>
+              <input id="check-in" name="check-in" type="date" required />
+            </span>
+          </label>
+          <label class="search-field date-field">
+            <span class="field-icon calendar-icon" aria-hidden="true">▦</span>
+            <span class="field-copy">
+              <span class="field-label">Check out</span>
+              <input id="check-out" name="check-out" type="date" required />
+            </span>
+          </label>
+          <label class="search-field guests-field">
+            <span class="field-icon guest-icon" aria-hidden="true">♙</span>
+            <span class="field-copy">
+              <span class="field-label">Who's coming?</span>
+              <select id="guests" name="guests">
+                <option value="1">1 guest</option>
+                <option value="2" selected>2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6">6 guests</option>
+                <option value="7">7 guests</option>
+                <option value="8">8 guests</option>
+                <option value="9">9 guests</option>
+                <option value="10">10 guests</option>
+              </select>
+            </span>
+          </label>
+          <button class="search-button" type="submit">
+            <span>Find a stay</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </form>
+      </section>
+
+      <section class="intro section-wrap" id="about">
+        <div class="eyebrow dark-eyebrow">
+          <span class="eyebrow-line"></span>
+          THE ISLAND IS YOURS
+        </div>
+        <div class="intro-grid">
+          <h2>More than a<br /><em>place to stay.</em></h2>
+          <div class="intro-copy">
+            <p>
+              A barefoot morning on the east coast. Street food in Port Louis.
+              A sunset you didn't plan for. Mauritius has a way of making every
+              day feel like your own.
+            </p>
+            <a class="text-link dark-link" href="#experiences">
+              Get to know the island <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="island-facts" aria-label="Mauritius highlights">
+          <div class="fact">
+            <span class="fact-number">01</span>
+            <span class="fact-title">One island, many worlds</span>
+            <span class="fact-copy">Coastlines, forests, mountains &amp; city life</span>
+          </div>
+          <div class="fact">
+            <span class="fact-number">02</span>
+            <span class="fact-title">A welcome in every language</span>
+            <span class="fact-copy">Creole warmth, wherever you wander</span>
+          </div>
+          <div class="fact">
+            <span class="fact-number">03</span>
+            <span class="fact-title">Room to find your rhythm</span>
+            <span class="fact-copy">Slow days are always on the itinerary</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stays-section section-wrap" id="stays">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow dark-eyebrow">
+              <span class="eyebrow-line"></span>
+              STAY A LITTLE LONGER
+            </div>
+            <h2>Find your <em>somewhere.</em></h2>
+          </div>
+          <p class="section-subtitle">
+            Thoughtful places to land, from slow-coast hideaways to lively
+            island homes.
+          </p>
+        </div>
+        <div class="filter-row">
+          <div class="destination-chips" role="group" aria-label="Filter by area">
+            <button class="filter-chip is-active" type="button" data-destination="">
+              All stays
+            </button>
+            <button class="filter-chip" type="button" data-destination="North Coast">
+              North Coast
+            </button>
+            <button class="filter-chip" type="button" data-destination="West Coast">
+              West Coast
+            </button>
+            <button class="filter-chip" type="button" data-destination="South Coast">
+              South Coast
+            </button>
+            <button class="filter-chip" type="button" data-destination="East Coast">
+              East Coast
+            </button>
+          </div>
+          <span class="results-count" id="results-count" aria-live="polite"></span>
+        </div>
+        <div class="stay-grid" id="stay-grid" aria-live="polite"></div>
+        <div class="loading-message" id="loading-message">Finding your island stay…</div>
+      </section>
+
+      <section class="experience-section" id="experiences">
+        <div class="experience-image" aria-hidden="true"></div>
+        <div class="experience-content">
+          <div class="eyebrow light-eyebrow">
+            <span class="eyebrow-line"></span>
+            TAKE THE SCENIC ROUTE
+          </div>
+          <h2>Make room<br />for <em>the unexpected.</em></h2>
+          <p>
+            Trade the usual itinerary for a market morning, a mountain trail,
+            or one more swim before sunset.
+          </p>
+          <a class="text-link hero-link" href="#stays">
+            Start with a stay <span aria-hidden="true">↗</span>
+          </a>
+          <span class="experience-number">ISLAND NOTES &nbsp; / &nbsp; 001</span>
+        </div>
+      </section>
+
+      <section class="closing section-wrap">
+        <span class="closing-mark" aria-hidden="true">✳</span>
+        <p>Somewhere between the sea and the sky,</p>
+        <h2>you'll find <em>your Mauritius.</em></h2>
+        <a class="closing-button" href="#stays">
+          Find your stay <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Go Mauritius home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42" role="img">
+            <path d="M7 25.5c5.4 0 5.4-9 10.8-9s5.4 9 10.8 9 5.4-9 10.8-9" />
+            <path d="M7 32c5.4 0 5.4-9 10.8-9s5.4 9 10.8 9 5.4-9 10.8-9" />
+            <path d="M21 5v8m-4-4h8" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">go <strong>mauritius</strong></span>
+      </a>
+      <p>Made for finding your own way around the island.</p>
+      <span class="footer-copyright">© <span id="current-year"></span> Go Mauritius</span>
+      <script src="/site.js" defer></script>
+    </footer>
+
+    <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+      <button class="dialog-close" id="close-dialog" type="button" aria-label="Close booking form">
+        ×
+      </button>
+      <div class="dialog-eyebrow">YOUR ISLAND PLANS</div>
+      <h2 id="booking-title">Ask about this <em>stay.</em></h2>
+      <p class="dialog-stay-name" id="dialog-stay-name"></p>
+      <form id="booking-form">
+        <input id="booking-stay-id" name="stay-id" type="hidden" />
+        <input id="booking-check-in" name="check-in" type="hidden" />
+        <input id="booking-check-out" name="check-out" type="hidden" />
+        <input id="booking-guests" name="guests" type="hidden" />
+        <label>
+          Your name
+          <input name="guest-name" type="text" autocomplete="name" required minlength="2" maxlength="100" />
+        </label>
+        <label>
+          Email address
+          <input name="email" type="email" autocomplete="email" required maxlength="254" />
+        </label>
+        <label>
+          A note for the host <span class="optional-label">optional</span>
+          <textarea name="message" rows="3" maxlength="1000" placeholder="Anything you'd like to ask?"></textarea>
+        </label>
+        <p class="booking-dates" id="booking-dates"></p>
+        <button class="dialog-submit" type="submit">
+          Send booking request <span aria-hidden="true">↗</span>
+        </button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        <p class="form-note">
+          This is a demo request. The host will need to confirm availability.
+        </p>
+      </form>
+    </dialog>
+  </body>
+</html>
